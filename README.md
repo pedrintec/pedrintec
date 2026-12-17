@@ -12,8 +12,7 @@
 
 - 🤖 Crio conteúdo sobre **Inteligência Artificial** e tecnologia no Instagram e YouTube
 - 🎓 **PEDRINTEC** — educação em tecnologia
-- 🏃 **Nova Run** — comunidade de corrida + produto digital
-- 🌌 Dono da agência **Gravity**
+- 🏃 **Nova Run** — assessoria de corrida
 - ⚡ Curto automações, bots e ferramentas com IA
 
 ##
@@ -51,5 +50,3 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=pedrintec&color=blueviolet&style=flat-square" alt="Visitas" />
-  <p>💡 <i>"Tecnologia é a ponte entre a ideia e o resultado."</i></p>
-</div>
