@@ -37,13 +37,14 @@
 
 ### 🔥 Ritmo de código
 
-> ⚡ **+14.900 contribuições no último ano** — de julho pra cá, commit todo santo dia.
-
 <div align="center">
-  <img width="100%" alt="Streak" src="https://streak-stats.demolab.com?user=pedrintec&theme=github-dark-blue&hide_border=true" />
-  <br/><br/>
-  <img width="100%" alt="Gráfico de atividade" src="https://github-readme-activity-graph.vercel.app/graph?username=pedrintec&theme=github-compact&hide_border=true&area=true" />
+
+![Contribuições](https://img.shields.io/badge/14.900%2B-contribuições_no_último_ano-2ea043?style=for-the-badge&logo=github&logoColor=white)
+![Ativo](https://img.shields.io/badge/desde_julho-ativo_todos_os_dias-1f6feb?style=for-the-badge&logo=githubactions&logoColor=white)
+
 </div>
+
+> ⚡ A partir de julho o gráfico ficou verde: **+14.900 contribuições** em projetos de IA, automações, páginas e sistemas — a maior parte em repositórios privados.
 
 ##
 
