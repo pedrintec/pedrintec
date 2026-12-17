@@ -1,19 +1,29 @@
 ## 👨‍💻 Pedro Henrique do Carmo
 
-**🚀 Criador de conteúdo sobre IA & Tecnologia | Fundador da PEDRINTEC**
+**🚀 Desenvolvedor • Agentes de IA • Motion Design • Fundador da PEDRINTEC**
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/eusoupedrintec)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@eusoupedrintec)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/pedrintec)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@eupedrintec)
 [![Site](https://img.shields.io/badge/pedrintec.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.pedrintec.com)
 
 ##
 
 ### 🙋‍♂️ Sobre mim
 
-- 🤖 Crio conteúdo sobre **Inteligência Artificial** e tecnologia no Instagram e YouTube
-- 🎓 **PEDRINTEC** — educação em tecnologia
-- 🏃 **Nova Run** — assessoria de corrida
-- ⚡ Curto automações, bots e ferramentas com IA
+💻 **Desenvolvedor & criativo** — uno código, design e estratégia para tirar ideias do papel.
+
+- 🤖 **Agentes de IA** — crio agentes, automações e fluxos inteligentes
+- 🚀 **Lançamentos** — páginas, funis e toda a estrutura por trás
+- 🌐 **Páginas & estruturas** — landing pages, sites e sistemas web
+- 🎬 **Motion design** — vídeos animados e conteúdo visual
+- 📦 **Infoprodutor** — produtos digitais e cursos
+- ⚙️ **CRM & automação** — integrações, bots e processos no piloto automático
+
+### 🏢 Onde estou
+
+- 🎓 **PEDRINTEC** — educação em tecnologia: aulas, conteúdo sobre IA e o **PEDRINTEC Motion**
+- 🏃 **Nova Run** — faço parte da frente de **marketing e branding** da assessoria de corrida
+- 📱 Crio conteúdo sobre **Inteligência Artificial** e tecnologia no Instagram e YouTube
 
 ##
 
