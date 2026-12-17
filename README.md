@@ -22,7 +22,7 @@
 ### 🏢 Onde estou
 
 - 🎓 **PEDRINTEC** — educação em tecnologia: aulas, conteúdo sobre IA e o **PEDRINTEC Motion**
-- 🏃 **Nova Run** — faço parte da equipe **marketing e branding** da assessoria de corrida
+- 🏃 **Nova Run** — Desenvolvedor e estrategosta da equipe de  **marketing e branding** da assessoria de corrida
 - 📱 Crio conteúdo sobre **Inteligência Artificial** e tecnologia no Instagram e YouTube
 
 ##
