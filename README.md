@@ -35,6 +35,18 @@
 
 ##
 
+### 🔥 Ritmo de código
+
+> ⚡ **+14.900 contribuições no último ano** — de julho pra cá, commit todo santo dia.
+
+<div align="center">
+  <img width="100%" alt="Streak" src="https://streak-stats.demolab.com?user=pedrintec&theme=github-dark-blue&hide_border=true" />
+  <br/><br/>
+  <img width="100%" alt="Gráfico de atividade" src="https://github-readme-activity-graph.vercel.app/graph?username=pedrintec&theme=github-compact&hide_border=true&area=true" />
+</div>
+
+##
+
 ### 📊 Estatísticas
 
 <div>
@@ -48,7 +60,7 @@
 
 ##
 
-### 🔥 Projetos em destaque
+### 📂 Projetos em destaque
 
 | Projeto | Descrição |
 |---|---|
@@ -60,3 +72,5 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=pedrintec&color=blueviolet&style=flat-square" alt="Visitas" />
+  <p>💡 <i>"Tecnologia é a ponte entre a ideia e o resultado."</i></p>
+</div>
